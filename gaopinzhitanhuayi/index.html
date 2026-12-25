@@ -1,0 +1,1082 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高品质探花_高端探花文化解析与品质鉴赏_高品质探花理念实践</title>
+<meta name="description" content="高品质探花官方站点，深入解析高端探花文化的审美标准、场景礼仪与品质体系，呈现高品质探花的理念、作品、人物与生活方式，分享理性鉴赏经验与最新资讯。">
+<meta name="keywords" content="高品质探花,高端探花文化,高品质探花理念,探花品质鉴赏">
+<meta property="og:title" content="高品质探花_高端探花文化解析与品质鉴赏_高品质探花理念实践">
+<meta property="og:description" content="高品质探花官方站点，解析高端探花文化的审美标准、场景礼仪与品质体系。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#2f4b7c;
+  --primary-2:#41679f;
+  --primary-soft:#e8eef7;
+  --accent:#c98b3a;
+  --accent-soft:#fbf3e6;
+  --ink:#1d2432;
+  --ink-2:#44506a;
+  --line:#d9e0ec;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(34,50,80,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:10px;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(1.75rem,4.2vw,2.85rem);}
+h2{font-size:clamp(1.35rem,2.7vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:min(100% - 2.5rem,var(--max));margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  background:var(--primary);
+  color:#eaf0fa;
+  font-size:.82rem;
+  padding:.5rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.22rem;font-weight:800;color:var(--primary);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),#5b81bd);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(47,75,124,.32);
+}
+.menu{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;align-items:center;}
+.menu a{
+  padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;transition:background .2s,color .2s;
+}
+.menu a:hover,.menu a:focus-visible{background:var(--primary-soft);color:var(--primary);outline:none;}
+.menu a[aria-current="true"]{color:var(--primary);font-weight:700;background:var(--primary-soft);}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:10px;padding:.55rem 1.1rem;
+  font-size:.92rem;font-weight:600;cursor:pointer;transition:.22s;
+  background:var(--primary);color:#fff;font-family:inherit;
+}
+.btn:hover{background:var(--primary-2);transform:translateY(-1px);}
+.btn:focus-visible{outline:3px solid rgba(47,75,124,.35);outline-offset:2px;}
+.btn.ghost{background:#fff;color:var(--primary);border-color:var(--line);}
+.btn.ghost:hover{background:var(--primary-soft);}
+.burger{
+  display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;position:relative;
+}
+.burger span{
+  position:absolute;left:11px;right:11px;height:2px;background:var(--primary);border-radius:2px;
+  transition:transform .25s,opacity .2s;
+}
+.burger span:nth-child(1){top:14px;}
+.burger span:nth-child(2){top:20px;}
+.burger span:nth-child(3){top:26px;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;color:#f3f7fd;overflow:hidden;
+  background:linear-gradient(120deg,#243b64 0%,#2f4b7c 48%,#456a9e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,139,58,.30),transparent 42%),
+             radial-gradient(circle at 8% 88%,rgba(120,175,255,.22),transparent 45%);
+}
+.hero .wrap{position:relative;z-index:2;padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:#f0c07a;}
+.hero p{color:#d6e2f4;font-size:1.05rem;max-width:34em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{
+  font-size:.84rem;padding:.3rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);color:#eaf2fd;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.hero-actions .btn{background:#f0c07a;color:#22334f;}
+.hero-actions .btn:hover{background:#ffd89b;}
+.hero-actions .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45);}
+.hero-actions .btn.ghost:hover{background:rgba(255,255,255,.14);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:18px;box-shadow:0 22px 50px rgba(9,18,34,.38);}
+.hero-card{
+  position:absolute;left:-1.1rem;bottom:-1.1rem;
+  background:#fff;color:var(--ink);border-radius:14px;padding:.85rem 1.05rem;
+  box-shadow:var(--shadow);font-size:.86rem;max-width:16rem;
+}
+.hero-card b{display:block;color:var(--primary);font-size:1rem;}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.22);
+}
+.stats div{text-align:center;}
+.stats strong{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:#fff;}
+.stats span{font-size:.82rem;color:#c6d6ee;}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0;}
+.sec-head{max-width:44rem;margin-bottom:2rem;}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.22rem .75rem;border-radius:999px;margin-bottom:.8rem;
+}
+.sec-head p{font-size:1.02rem;}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.6rem;}
+
+/* 卡片 */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(34,50,80,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9c9e4;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--primary-soft);color:var(--primary);font-weight:800;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.45rem;color:var(--ink);}
+.card p{font-size:.94rem;margin-bottom:.8rem;}
+.card .meta{font-size:.8rem;color:#7b879e;margin-top:auto;}
+
+/* 理念区 */
+.idea{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.idea-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.idea-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+.idea-list li{
+  background:var(--bg);border-radius:12px;padding:1rem 1.1rem;
+  border-left:4px solid var(--primary);
+}
+.idea-list b{display:block;color:var(--primary);margin-bottom:.15rem;}
+.idea-list span{font-size:.92rem;color:var(--ink-2);}
+.ratio-frame{position:relative;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+.ratio-frame img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:0;}
+.ratio-frame figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;color:#fff;font-size:.86rem;
+  background:linear-gradient(transparent,rgba(20,32,54,.86));
+}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:#b9c9e4;color:var(--primary);}
+.chip[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary);font-weight:600;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;
+  font-family:inherit;min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid rgba(47,75,124,.3);border-color:var(--primary);}
+.work-card{padding:0;overflow:hidden;}
+.work-card img{aspect-ratio:16/10;object-fit:cover;border-radius:0;}
+.work-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.work-body .tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--primary);
+  background:var(--primary-soft);padding:.16rem .6rem;border-radius:6px;
+}
+.work-body h3{margin:0;font-size:1.06rem;}
+.work-body p{font-size:.9rem;margin:0;}
+.work-foot{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .75rem;font-size:.84rem;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;
+}
+.like-btn:hover{border-color:#e2a1a1;color:#c04545;}
+.like-btn.on{background:#fdeeee;border-color:#eeb4b4;color:#c04545;font-weight:700;}
+.share-btn{margin-left:auto;font-size:.82rem;color:var(--primary);background:none;border:none;cursor:pointer;font-family:inherit;padding:.28rem .4rem;border-radius:8px;}
+.share-btn:hover{background:var(--primary-soft);}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:#7b879e;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 人物 */
+.people{background:linear-gradient(180deg,#eef3fa,#f5f7fb);}
+.profile{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.profile:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.profile img{aspect-ratio:1/1;object-fit:cover;border-radius:0;}
+.profile .p-body{padding:1.2rem;}
+.profile h3{margin-bottom:.2rem;font-size:1.05rem;}
+.profile .role{font-size:.82rem;color:var(--accent);font-weight:700;margin-bottom:.5rem;display:block;}
+.profile p{font-size:.9rem;}
+.profile .p-more{
+  background:none;border:none;padding:0;color:var(--primary);font-weight:600;
+  cursor:pointer;font-family:inherit;font-size:.88rem;border-bottom:1px dashed var(--primary);
+}
+.profile .p-more:hover{color:var(--primary-2);}
+
+/* 资讯 + 收藏 */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.2rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:.22s;
+}
+.news-item:hover{border-color:#b9c9e4;box-shadow:0 6px 18px rgba(34,50,80,.07);}
+.news-date{
+  flex:0 0 auto;text-align:center;background:var(--primary-soft);border-radius:10px;
+  padding:.5rem .7rem;color:var(--primary);min-width:4.2rem;
+}
+.news-date b{display:block;font-size:1.15rem;line-height:1.1;}
+.news-date span{font-size:.72rem;}
+.news-item h3{font-size:1rem;margin-bottom:.3rem;}
+.news-item p{font-size:.9rem;margin:0;}
+.news-item .save{
+  margin-left:auto;flex:0 0 auto;border:1px solid var(--line);background:#fff;
+  border-radius:9px;padding:.35rem .65rem;font-size:.8rem;cursor:pointer;
+  color:var(--ink-2);font-family:inherit;transition:.2s;white-space:nowrap;
+}
+.news-item .save:hover{border-color:var(--accent);color:var(--accent);}
+.news-item .save.on{background:var(--accent-soft);border-color:var(--accent);color:#9a6a22;font-weight:700;}
+
+/* FAQ */
+.faq{background:#fff;border-top:1px solid var(--line);}
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;background:#fff;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--primary-soft);}
+.faq-q .plus{color:var(--primary);font-size:1.2rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{padding:0 1.15rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-item.open .faq-a{max-height:20rem;padding:0 1.15rem 1.1rem;}
+.faq-a p{font-size:.92rem;margin:0;}
+
+/* 订阅/联系 */
+.cta{
+  background:linear-gradient(120deg,#2f4b7c,#41679f);color:#eaf2fd;border-radius:18px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr .8fr;
+  gap:1.8rem;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#cfe0f6;}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta input{
+  flex:1 1 12rem;border:none;border-radius:10px;padding:.65rem .9rem;font-family:inherit;font-size:.94rem;
+}
+.cta input:focus{outline:2px solid #f0c07a;}
+.cta .btn{background:#f0c07a;color:#22334f;}
+.cta .btn:hover{background:#ffd89b;}
+
+/* 页脚 */
+footer{background:#182a45;color:#b8c8e0;padding:2.6rem 0 1.4rem;margin-top:0;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+footer p{color:#9db1cf;font-size:.88rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;}
+footer a{color:#b8c8e0;font-size:.88rem;transition:color .2s;}
+footer a:hover{color:#f0c07a;}
+.foot-logo{color:#fff;font-size:1.15rem;font-weight:800;margin-bottom:.6rem;display:flex;gap:.5rem;align-items:center;}
+.foot-logo .mark{background:linear-gradient(135deg,#f0c07a,#c98b3a);color:#1d2432;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;font-size:.8rem;font-weight:800;}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ea3c2;
+}
+
+/* 工具类 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#182a45;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(10,20,36,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,75,124,.35);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-2);transform:translateY(-3px);}
+dialog{
+  border:none;border-radius:16px;padding:0;max-width:min(92vw,460px);
+  box-shadow:0 22px 60px rgba(10,20,36,.35);background:#fff;color:var(--ink);
+}
+dialog::backdrop{background:rgba(16,26,44,.55);backdrop-filter:blur(3px);}
+.dlg-head{padding:1.3rem 1.4rem .4rem;}
+.dlg-body{padding:0 1.4rem 1.1rem;font-size:.94rem;}
+.dlg-body p{font-size:.93rem;}
+.dlg-foot{padding:.9rem 1.4rem 1.3rem;display:flex;justify-content:flex-end;gap:.6rem;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;max-width:560px;}
+  .hero-card{left:auto;right:.8rem;bottom:-1.2rem;}
+  .idea-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;
+    box-shadow:0 14px 26px rgba(34,50,80,.12);
+    display:none;
+  }
+  .menu.open{display:flex;}
+  .menu a{padding:.7rem .9rem;font-size:.96rem;}
+  .nav-tools .btn{display:none;}
+  .stats{grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;}
+  .news-item{flex-wrap:wrap;}
+  .news-item .save{margin-left:0;}
+  .foot-grid{grid-template-columns:1fr;}
+  .topbar .wrap{justify-content:center;text-align:center;}
+  .card{padding:1.2rem;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .logo{font-size:1.05rem;}
+  .hero-card{position:static;margin-top:.9rem;max-width:none;}
+  .stats{grid-template-columns:1fr 1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"高品质探花",
+  "url":"https://example.com/gaopinzhi-tanhua",
+  "description":"高品质探花是围绕高端探花文化、审美标准与场景礼仪打造的内容品牌，提供品质鉴赏、人物访谈与行业资讯。",
+  "slogan":"以品质为尺，以审美为眼",
+  "areaServed":"中国大陆",
+  "knowsAbout":["高品质探花","高端探花文化","探花品质鉴赏","场景礼仪"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"高品质探花",
+  "url":"https://example.com/gaopinzhi-tanhua",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/gaopinzhi-tanhua?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>高品质探花 · 高端探花文化内容平台</span>
+    <span>本期更新：2026年12月24日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="高品质探花首页">
+      <span class="mark" aria-hidden="true">探</span>
+      <span>高品质探花</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#standard">品质标准</a></li>
+        <li><a href="#works">作品图鉴</a></li>
+        <li><a href="#people">人物志</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn ghost" type="button" id="copyLink">复制链接</button>
+      <button class="btn" type="button" id="openContact">加入交流</button>
+      <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1 id="hero-title">高品质探花：以品质为尺，重塑<em>高端探花</em>审美</h1>
+          <p>高品质探花并非抽象的标签，而是一套可被观察、比较与沉淀的审美方法。我们从选材、光线、节奏到礼仪表达，把高端探花文化拆解为可执行的细节，让每一次呈现都经得住近距离的审视与时间的检验。</p>
+          <ul class="hero-tags">
+            <li>高端探花文化</li>
+            <li>品质鉴赏</li>
+            <li>场景礼仪</li>
+            <li>审美方法论</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn" href="#works">浏览品质作品</a>
+            <a class="btn ghost" href="#standard">阅读品质标准</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+               alt="高品质探花主题展厅中的光影陈列，暖色灯光落在深蓝背景的展台上" width="900" height="640" loading="eager">
+          <div class="hero-card">
+            <b>本期主题</b>
+            <span>光比与留白：高品质探花视觉的第一道门槛</span>
+          </div>
+        </div>
+      </div>
+      <div class="stats">
+        <div><strong>12</strong><span>项品质评估维度</span></div>
+        <div><strong>86</strong><span>组精选案例档案</span></div>
+        <div><strong>240+</strong><span>位从业者访谈</span></div>
+        <div><strong>6</strong><span>年持续内容沉淀</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品质标准 -->
+  <section id="standard" aria-labelledby="standard-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">标准体系</span>
+        <h2 id="standard-title">高品质探花的六项判断依据</h2>
+        <p>判断高端探花是否成立，短期看呈现，长期看稳定性。我们归纳出六项可复核的依据，帮助读者建立自己的判断秩序，而不是依赖单一的风格偏好。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>光的层次</h3>
+          <p>高品质探花的画面从不追求平均亮度，而是让主光、辅光与轮廓光形成清晰分工。光比合理时，主体的质感会被自然托出，暗部保留细节而非沉入黑块。</p>
+          <div class="meta">评估要点：动态范围、暗部还原、高光溢出控制</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>材质的真实感</h3>
+          <p>材质是探花品质最容易暴露问题的地方。织物纹理、金属反射、木质孔隙都需要在可控光线下如实呈现，任何过度的后期磨皮都会让高端探花失去可信度。</p>
+          <div class="meta">评估要点：纹理清晰度、反射一致性、色彩偏移</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>节奏与留白</h3>
+          <p>高端探花讲究呼吸感。留白不是空缺，而是为视觉重心让出空间。节奏由疏密、大小、虚实交替构成，过于填满的画面往往在第一秒就消耗了观者的耐心。</p>
+          <div class="meta">评估要点：视觉重心、疏密变化、边界呼吸</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>色彩克制</h3>
+          <p>克制的配色是高品质探花的显性特征。通常以一组主色加一组中性色构成，辅助色只承担提示作用。色彩越收敛，主体越突出，跨媒介呈现时也越稳定。</p>
+          <div class="meta">评估要点：色域范围、主辅比例、跨设备偏差</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>礼仪与边界</h3>
+          <p>探花文化的底色是尊重。高品质探花要求参与各方在拍摄、记录与传播中保持明确边界，涉及人物的场景须以知情同意为前提，边界感本身就是品质的一部分。</p>
+          <div class="meta">评估要点：授权链完整、传播范围明确、内容克制</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>可复现性</h3>
+          <p>一次出色可能是偶然，持续出色才是标准。高品质探花强调流程可复现：同一条件下的多组呈现应当保持一致的基调与完成度，这决定了品牌的长期可信度。</p>
+          <div class="meta">评估要点：流程标准化、偏差记录、迭代记录</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 理念 -->
+  <section class="idea" id="idea" aria-labelledby="idea-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌理念</span>
+        <h2 id="idea-title">高品质探花做减法，也做长期主义</h2>
+        <p>我们把高端探花文化理解为一门关于克制的行业。行业里不缺刺激眼球的做法，缺的是经得起三年后回看的完成度。高品质探花愿意用更慢的节奏，换取更长的生命周期。</p>
+      </div>
+      <div class="idea-grid">
+        <ul class="idea-list">
+          <li>
+            <b>先立标准，再谈风格</b>
+            <span>风格会随季节更迭，标准却能沉淀为资产。我们在项目启动前固定光比、色域与构图基线，让自由表达建立在稳定地基之上。</span>
+          </li>
+          <li>
+            <b>拒绝堆叠式表达</b>
+            <span>元素越多，注意力越分散。高品质探花倾向用最少的元素讲清一件事，把复杂留在准备阶段，而不是塞进最终画面。</span>
+          </li>
+          <li>
+            <b>尊重被记录的每一方</b>
+            <span>场景中的每个人、每件物品都有其位置与意义。我们坚持透明沟通与明确授权，让内容在被观看时仍然体面。</span>
+          </li>
+          <li>
+            <b>为复看而制作</b>
+            <span>一次传播的高潮并不等于价值。高品质探花更关注作品在半年、一年后是否仍有解读空间，这也是我们持续建档的原因。</span>
+          </li>
+        </ul>
+        <figure class="ratio-frame">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70"
+               alt="高品质探花工作室内景，木质长桌与柔和侧光构成的克制布置" width="900" height="675" loading="lazy">
+          <figcaption>工作室内景 · 以克制的布置换取稳定的画面基调</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品图鉴 -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">作品图鉴</span>
+        <h2 id="works-title">高品质探花案例档案</h2>
+        <p>以下案例按主题归类，均附有可公开的创作说明。可以使用标签筛选或输入关键词，快速定位你感兴趣的品质方向。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="光比" aria-pressed="false">光比</button>
+        <button class="chip" type="button" data-filter="材质" aria-pressed="false">材质</button>
+        <button class="chip" type="button" data-filter="留白" aria-pressed="false">留白</button>
+        <button class="chip" type="button" data-filter="色彩" aria-pressed="false">色彩</button>
+        <div class="search-box">
+          <label class="sr-only" for="workSearch">搜索案例</label>
+          <input id="workSearch" type="search" placeholder="搜索案例名称或说明" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card work-card" data-tag="光比" data-key="黄昏主光 光比控制">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70"
+               alt="黄昏自然光下的高品质探花场景，山脊轮廓被侧逆光勾出" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="tag">光比</span>
+            <h3>《黄昏主光》</h3>
+            <p>以自然侧逆光塑造轮廓，控制高光不过溢，暗部保留环境信息，形成层次分明的高品质探花基调。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-count="128" aria-label="喜欢这个案例">♡ <span>128</span></button>
+              <button class="share-btn" type="button">复制案例</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tag="材质" data-key="织物纹理 金属反射 材质还原">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=70"
+               alt="高品质探花中的材质特写，表盘金属反射与皮面纹理清晰可辨" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="tag">材质</span>
+            <h3>《肌理之证》</h3>
+            <p>针对金属与皮革的反射特性分别布光，强调高端探花对真实质感的还原，避免后期统一磨皮。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-count="96" aria-label="喜欢这个案例">♡ <span>96</span></button>
+              <button class="share-btn" type="button">复制案例</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tag="留白" data-key="空间呼吸 构图留白 视觉重心">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=70"
+               alt="高品质探花构图留白示例，建筑线条与大片空域构成安静画面" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="tag">留白</span>
+            <h3>《空域》</h3>
+            <p>把主体推向三分线外，用大面积空域承接视线。留白不是浪费，而是高端探花中最贵的表达方式。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-count="154" aria-label="喜欢这个案例">♡ <span>154</span></button>
+              <button class="share-btn" type="button">复制案例</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tag="色彩" data-key="低饱和 配色克制 色域">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=70"
+               alt="高品质探花色彩研究，低饱和蓝绿配色在画面上形成冷静秩序" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="tag">色彩</span>
+            <h3>《低饱和秩序》</h3>
+            <p>将色域压缩到三色以内，以主色稳定画面、辅助色提示层次，验证高品质探花在跨设备下的一致表现。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-count="71" aria-label="喜欢这个案例">♡ <span>71</span></button>
+              <button class="share-btn" type="button">复制案例</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tag="光比" data-key="夜景 灯位 反射控制">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70"
+               alt="夜景拍摄中的高品质探花布光，蓝色环境光与暖色点光形成对比" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="tag">光比</span>
+            <h3>《夜航灯位》</h3>
+            <p>在复杂夜景中建立可控的主光锚点，让高端探花在强烈环境光干扰下依然保持主体辨识度。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-count="88" aria-label="喜欢这个案例">♡ <span>88</span></button>
+              <button class="share-btn" type="button">复制案例</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tag="材质" data-key="木作 陶瓷 手感">
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=800&q=70"
+               alt="高品质探花木质与陶瓷器物的静物陈列，表面纹理细腻" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="tag">材质</span>
+            <h3>《木与陶》</h3>
+            <p>用柔和漫射光表现器物的手作痕迹，把高端探花的工艺细节交给观看者自行确认，而不是强加结论。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-count="63" aria-label="喜欢这个案例">♡ <span>63</span></button>
+              <button class="share-btn" type="button">复制案例</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyTip" hidden>没有匹配的案例，试试其他标签或更短的关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物志 -->
+  <section class="people" id="people" aria-labelledby="people-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">人物志</span>
+        <h2 id="people-title">推动高品质探花向前的人</h2>
+        <p>他们来自拍摄、造型、空间与内容策划等不同环节，共同点是愿意为完成度多花一点时间。点击“了解理念”，查看他们的方法论摘要。</p>
+      </div>
+      <div class="grid-3">
+        <article class="profile">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70"
+               alt="人物志肖像，一位从事高端探花布光工作的女摄影师" width="600" height="600" loading="lazy">
+          <div class="p-body">
+            <h3>沈知微</h3>
+            <span class="role">布光指导 · 从业十一年</span>
+            <p>主张“先测光比、再谈氛围”，认为高品质探花的差别往往藏在暗部的两档宽容度里。</p>
+            <button class="p-more" type="button" data-name="沈知微" data-text="沈知微在长期拍摄中总结出三档光比工作法：主辅比 1:1.5 用于柔和叙述，1:3 用于强调结构，1:5 仅用于极简轮廓。她的观点是，高端探花的技术门槛不高，难的是每次都愿意重新测量。">了解理念</button>
+          </div>
+        </article>
+        <article class="profile">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=70"
+               alt="人物志肖像，一位从事高品质探花材质研究工作的男造型师" width="600" height="600" loading="lazy">
+          <div class="p-body">
+            <h3>陆之川</h3>
+            <span class="role">材质研究 · 从业九年</span>
+            <p>专注织物与金属的表面表现，坚持在真实光线下确认颜色，反对用统一滤镜覆盖材质差异。</p>
+            <button class="p-more" type="button" data-name="陆之川" data-text="陆之川建立了包含一百二十种常见材质的反射档案，用于在前期沟通阶段快速确定布光方案。他认为高品质探花的可信度来自一致性：同一种材质在不同画面里应当看起来像同一种东西。">了解理念</button>
+          </div>
+        </article>
+        <article class="profile">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=600&q=70"
+               alt="人物志肖像，一位负责高品质探花内容策划与礼仪沟通的女性" width="600" height="600" loading="lazy">
+          <div class="p-body">
+            <h3>顾闻秋</h3>
+            <span class="role">内容策划 · 从业八年</span>
+            <p>负责前期沟通与授权边界设计，把礼仪规范写进流程表，让高端探花在传播阶段依然保持分寸。</p>
+            <button class="p-more" type="button" data-name="顾闻秋" data-text="顾闻秋将授权拆分为拍摄、存档、传播三层，每一层单独确认。她强调高品质探花不是把边界收紧到无法创作，而是让每个参与者清楚知道内容最终会出现在哪里。">了解理念</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">行业资讯</span>
+        <h2 id="news-title">高品质探花近期动态与观察</h2>
+        <p>记录行业里正在发生的变化，包括标准讨论、器材趋势与从业者访谈。可点击“收藏”把条目加入你的阅读清单。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>12/18</b><span>2026</span></div>
+          <div>
+            <h3>光比共识工作坊完成第三期</h3>
+            <p>来自六个城市的高端探花从业者围绕暗部还原展开实测，形成一份包含十二组对照的参考表，强调以可复现方式交流经验。</p>
+          </div>
+          <button class="save" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>12/09</b><span>2026</span></div>
+          <div>
+            <h3>材质档案扩充至一百二十种</h3>
+            <p>高品质探花材质研究项目新增陶瓷与再生纸类别记录，同步公开布光建议，帮助从业者在前期沟通阶段减少试错成本。</p>
+          </div>
+          <button class="save" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11/27</b><span>2026</span></div>
+          <div>
+            <h3>内容授权流程模板公开讨论</h3>
+            <p>面向高端探花场景的三层授权模板进入公开讨论阶段，从业者建议加入撤回机制，让参与者在传播周期内保有选择权。</p>
+          </div>
+          <button class="save" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11/15</b><span>2026</span></div>
+          <div>
+            <h3>年度案例档案完成归档</h3>
+            <p>本年度共收录八十六组高品质探花案例，按光比、材质、留白与色彩四类整理，附创作说明与偏差记录，供长期查阅。</p>
+          </div>
+          <button class="save" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于高品质探花的六个疑问</h2>
+        <p>以下问题来自读者与从业者的高频提问，点击展开查看回答。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">高品质探花和普通探花的差别在哪里？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>差别主要体现在稳定性和细节完成度。普通呈现可能在某次拍摄中表现良好，而高品质探花要求在既定条件下持续保持一致的画面基线，包括光比控制、材质还原与色彩收敛，这些都需要流程支撑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">判断高端探花是否合格，最快的方法是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>看暗部与高光两端。把画面缩到很小,如果主体依然清晰、暗部仍有信息、高光没有成片溢出，基本可以说明基础控制到位；再放大看材质纹理是否自然，就能快速形成判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么高品质探花强调礼仪与边界？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为品质不只是画面问题。涉及人物的场景如果没有清晰授权，内容在传播阶段就会产生风险。礼仪与边界保证各方都清楚内容去向，这本身就是完成度的一部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">品牌合作通常需要提供哪些资料？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议提供使用场景说明、参考光比、材质清单以及希望传播的范围。资料越具体，前期方案越容易对齐，也能减少反复修改带来的完成度损耗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何获取案例档案的说明文件？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可在页面底部输入邮箱订阅更新，我们会在每个维护周期推送新增案例的说明摘要。文件中包含布光参数区间与偏差记录，便于对照阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面内容多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每月至少更新一次资讯与案例，重大标准讨论会随进度补充。最近一次维护时间为 2026 年 12 月 24 日，新增内容会在顶部更新提示中标注。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">订阅高品质探花月度更新</h2>
+          <p>每月一封，包含案例摘要、标准讨论与人物访谈。我们只发送与高端探花相关的内容，不做无关推送。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label class="sr-only" for="email">邮箱地址</label>
+          <input id="email" type="email" placeholder="请输入邮箱地址" required>
+          <button class="btn" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true">探</span>高品质探花</div>
+        <p>以品质为尺，以审美为眼。高品质探花持续整理高端探花文化的判断方法与场景礼仪，为从业者与爱好者提供可复用的参考。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#standard">品质标准</a></li>
+          <li><a href="#idea">品牌理念</a></li>
+          <li><a href="#works">作品图鉴</a></li>
+          <li><a href="#people">人物志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>近期更新</h4>
+        <ul>
+          <li><a href="#news">光比共识工作坊</a></li>
+          <li><a href="#news">材质档案扩充</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>投稿与合作：contact@example.com</li>
+          <li>工作时间：周一至周五</li>
+          <li>内容维护：2026/12/24</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 高品质探花 · 高端探花文化内容平台</span>
+      <span>本页内容聚焦高品质探花理念与品质鉴赏方法</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<dialog id="authorDlg" aria-labelledby="dlgName">
+  <div class="dlg-head"><h3 id="dlgName">人物理念</h3></div>
+  <div class="dlg-body"><p id="dlgText"></p></div>
+  <div class="dlg-foot"><button class="btn" type="button" id="dlgClose">关闭</button></div>
+</dialog>
+
+<dialog id="contactDlg" aria-labelledby="contactTitle">
+  <div class="dlg-head"><h3 id="contactTitle">加入高品质探花交流</h3></div>
+  <div class="dlg-body">
+    <p>留下你的邮箱，我们会发送月度案例摘要与合作说明。我们仅用于内容沟通，不做其他用途。</p>
+    <label class="sr-only" for="contactEmail">邮箱</label>
+    <input id="contactEmail" type="email" placeholder="你的邮箱地址" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;">
+  </div>
+  <div class="dlg-foot">
+    <button class="btn ghost" type="button" id="contactCancel">稍后再说</button>
+    <button class="btn" type="button" id="contactOk">提交</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+    catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 3. 作品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('workSearch');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var keys = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var tagOk = (activeTag === 'all') || tag.indexOf(activeTag) !== -1;
+      var kwOk = !kw || keys.toLowerCase().indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 4. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'),10) || 0;
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? (base + 1) : base;
+      var icon = btn.childNodes[0];
+      if(icon && icon.nodeType === 3){ icon.nodeValue = on ? '♥ ' : '♡ '; }
+      toast(on ? '已加入喜爱清单' : '已取消喜爱');
+    });
+  });
+
+  /* 5. 复制案例 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.closest('.work-card').querySelector('h3').textContent;
+      var text = '高品质探花案例 ' + name + ' — ' + location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ toast('已复制：' + name); }, function(){ toast('复制失败，请手动复制'); });
+      } else { toast('已记录：' + name); }
+    });
+  });
+
+  /* 6. 资讯收藏切换 */
+  document.querySelectorAll('.news-item .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已收藏该资讯' : '已取消收藏');
+    });
+  });
+
+  /* 7. 人物理念弹窗 */
+  var authorDlg = document.getElementById('authorDlg');
+  var dlgName = document.getElementById('dlgName');
+  var dlgText = document.getElementById('dlgText');
+  document.querySelectorAll('.p-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      dlgName.textContent = btn.getAttribute('data-name') + ' · 方法论摘要';
+      dlgText.textContent = btn.getAttribute('data-text');
+      if(authorDlg.showModal){ authorDlg.showModal(); } else { alert(dlgText.textContent); }
+    });
+  });
+  document.getElementById('dlgClose').addEventListener('click', function(){ authorDlg.close(); });
+  authorDlg.addEventListener('click', function(e){ if(e.target === authorDlg) authorDlg.close(); });
+
+  /* 8. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item && other.classList.contains('open')){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  });
+
+  /* 9. 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      toast('请输入有效的邮箱地址');
+      return;
+    }
+    toast('订阅成功，感谢关注高品质探花');
+    subForm.reset();
+  });
+
+  /* 10. 加入交流弹窗 */
+  var contactDlg = document.getElementById('contactDlg');
+  document.getElementById('openContact').addEventListener('click', function(){
+    if(contactDlg.showModal){ contactDlg.showModal(); } else { contactDlg.setAttribute('open',''); }
+  });
+  document.getElementById('contactCancel').addEventListener('click', function(){ contactDlg.close(); });
+  document.getElementById('contactOk').addEventListener('click', function(){
+    var v = document.getElementById('contactEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      toast('请输入有效的邮箱地址');
+      return;
+    }
+    contactDlg.close();
+    toast('已提交，我们会尽快与您联系');
+    document.getElementById('contactEmail').value = '';
+  });
+
+  /* 11. 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var navLinks = Array.prototype.slice.call(menu.querySelectorAll('a'));
+  var sections = ['top','standard','idea','works','people','news','faq'].map(function(id){ return document.getElementById(id); });
+
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+    var pos = window.scrollY + 120, current = 'top';
+    sections.forEach(function(sec){
+      if(sec && sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      if(href === current){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
